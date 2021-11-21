@@ -24,4 +24,14 @@
 (30%) Relevancia de los actores beneficiados con los análisis
 (30%) Claridad y utilidad de las acciones o decisiones que pueden tomar esos actores con el análisis propuesto**
 
+[Evaluación por Pares al Grupo 3](https://github.com/franciscomartino/archivos/blob/main/Evaluaci%C3%B3n%20Cualitativa%20de%20Pares%20(Grupo2).pdf)
+
+
 **Parte2. Evidencia de la evaluación a otro estudiante, dejada en el padlet "Resultados de análisis Grupo X" respectivo para esta actividad. La evaluación debe incluir comentarios y una valoración cualitativa del trabajo en términos de regular, bueno, excelente utilizando como base los criterios descritos en el parte anterior**
+
+![Evidencia Padlet](https://github.com/franciscomartino/archivos/blob/main/evaluacion2.JPG)
+
+![](https://github.com/franciscomartino/archivos/blob/main/evaluacion3.JPG)
+
+![](https://github.com/franciscomartino/archivos/blob/main/evaluacion1.JPG)
+
