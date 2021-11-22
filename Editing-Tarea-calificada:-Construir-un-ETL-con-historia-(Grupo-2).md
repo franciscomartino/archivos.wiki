@@ -35,6 +35,18 @@ Además se han considerado 6 dimensiones:
 
 **Parte2. Mostrar el estado final de la base de datos, con estadísticas sobre filas y columnas de las dimensiones y tablas de hecho y, con ejemplos de los registros insertados en cada una de ellas**
 
+![](https://github.com/franciscomartino/archivos/blob/main/Imagen2.PNG)
+
+![](https://github.com/franciscomartino/archivos/blob/main/Imagen3.PNG)
+
+![](https://github.com/franciscomartino/archivos/blob/main/Imagen4.PNG)
+
+![](https://github.com/franciscomartino/archivos/blob/main/Imagen5.PNG)
+
+![](https://github.com/franciscomartino/archivos/blob/main/Imagen6.PNG)
+
+![](https://github.com/franciscomartino/archivos/blob/main/Imagen7.PNG)
+
 **Parte3. Código asociado al proceso ETL**
 
 [Proceso ETL](https://github.com/franciscomartino/archivos/blob/main/Proceso_ETL_Historia.ipynb)
