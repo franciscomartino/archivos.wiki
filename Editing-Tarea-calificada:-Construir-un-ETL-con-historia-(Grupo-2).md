@@ -31,7 +31,10 @@ Además se han considerado 6 dimensiones:
 # Entregable2. Proceso ETL
 
 **Parte1. Descripción y justificación del proceso de ETL propuesto para cargar la información al modelo propuesto**
+![ETL con Historia](https://github.com/franciscomartino/archivos/blob/main/etl%20historia.jpg)
 
 **Parte2. Mostrar el estado final de la base de datos, con estadísticas sobre filas y columnas de las dimensiones y tablas de hecho y, con ejemplos de los registros insertados en cada una de ellas**
 
 **Parte3. Código asociado al proceso ETL**
+
+[Proceso ETL](https://github.com/franciscomartino/archivos/blob/main/Proceso_ETL_Historia.ipynb)
