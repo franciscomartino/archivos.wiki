@@ -5,6 +5,8 @@
 
 # Entregable1. Nueva versión de los análisis realizados previamente (análisis OLAP y tableros de control), para que consuman los datos de la última versión de la base de datos creada
 
+**Parte1. Imágenes del tablero de control y análisis OLAP adaptados, indicando los cambios realizados**
+
 A continuación, se muestran las imágenes de los tableros construidos con la base de datos suministrados. En estas se pueden realizar varios análisis sobre los datos, entre ellos, los siguientes:
 Cantidad de vuelos a través del tiempo, en este se colocó los meses en las columnas para determinar algún efecto de la estacionalidad. También se le agregó un filtro por el tipo de uso que se le da al aeropuerto
 
@@ -18,9 +20,26 @@ Por otro lado, se calculó el porcentaje de ocupación de carga dependiendo del 
 
 ![imagen3](https://github.com/franciscomartino/archivos/blob/main/OLAP_imagen3.png)
 
+También se modificó el tablero de control en Power BI, este tablero consta de 7 análisis entre los que se encuentran:
+•	Llenado de pasajeros vs capacidad ofrecida y su comportamiento en el tiempo
+•	Ocupación de carga vs la carga ofrecida y su comportamiento en el tiempo
+•	La cantidad de vuelos realizados y su comportamiento en el tiempo
+•	La cantidad de vuelos por departamento
+•	La distribución de vuelos por tipo de uso que se le da al aeropuerto
+•	La cantidad de vuelos por tipo de vuelo (Chárter, Regular, Taxi o Adicionales)
+•	Y la cantidad de vuelos por mes en el tiempo
+
+![imagen pbi](https://github.com/franciscomartino/archivos/blob/main/imagenpbi.png)
+
+**Parte2. Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos**
+
 Se adjunta el Excel donde se realizó el análisis OLAP
 
 [Análisis OLAP](https://github.com/franciscomartino/archivos/blob/main/An%C3%A1lisis%20OLAP.xlsx)
+
+Se adjunta el archivo de Power BI
+
+[Tablero de control](https://github.com/franciscomartino/archivos/blob/main/W6_Entregable1.pbix)
 
 ## Entregable 2. Análisis OLAP con nuevas dimensiones
 
