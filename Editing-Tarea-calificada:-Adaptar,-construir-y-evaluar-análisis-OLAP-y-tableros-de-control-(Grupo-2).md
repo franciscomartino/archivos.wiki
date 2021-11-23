@@ -9,13 +9,46 @@
 
 **Parte2. Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos**
 
-# Entregable2. Nuevo análisis propuesto que incluya una de las dimensiones a la que le incluyó manejo de historia en sus atributos
+## Entregable 2. Análisis OLAP con nuevas dimensiones
 
-**Parte1. Publicación del nuevo análisis propuesto para poder interactuar con él**
+### Proceso de construcción
 
-**Parte2. Subir el código fuente asociado al nuevo análisis y registrarlo en el padlet "Resultados de análisis Grupo X" dispuesto para esta actividad**
+El primer paso incluye la definición de los niveles de aprovechamiento como métricas a tener en cuenta en la tabla de hechos:
+* Desaprovechamiento Pasajeros = Sillas - Pasajeros, indica en unidades la cantidad de sillas vacías en los distintos vuelos que hubo.
+* Desaprovechamiento Carga = Carga Ofrecida - Carga Abordo, indica en kilogramos la cantidad de peso que no se ocupó del disponible en los vuelos.
 
-**Parte3. Describir las acciones y decisiones que puede tomar un rol particular de una organización, gracias al análisis propuesto y, los posibles beneficios que esto traería para la organización**
+En el segundo paso se seleccionan las dimensiones de interés, que En este caso incluyen la dimensión de tiempo (Fecha) y la dimensión aeropuerto principalmente, las cuáles junto a la tabla de hechos permiten identificar la cantidad de vuelos, los pasajeros, el origen y destino de los vuelos, la capacidad de carga y el peso transportado, entre otros. Para finalizar se utiliza la integración de la base de datos poblada en SQL Server y Visual Studio 2017.
+
+![Gráfico Visual Studio](https://github.com/franciscomartino/archivos/blob/main/Visual_OLAP_Historia.png)
+
+### Resultados Obtenidos
+
+![Gráfica OLAP 1](https://github.com/franciscomartino/archivos/blob/main/OLAP_Historia_1.png)
+
+EN este gráfico se construyeron los análisis de desaprovechamiento de tanto de carga como de pasajeros, donde es posible realizar filtros por origen, destino, tipo de vuelo, empresa transportadora y categoría de viaje. De este modo un analista puede obtener información relevante de forma mucho más simple que realizando consultas ('querys') en el entorno de SQL.
+
+![Gráfica OLAP 2](https://github.com/franciscomartino/archivos/blob/main/OLAP_Historia_2.png)
+
+La segunda gráfica dinámica que se muestra permite analizar la tendencia año a año de las métricas de desaprovechamiento, de este modo un analista puede diseñar estrategias que permitan mitigar las razones causantes de las diferencias, así mismo identificar otros patrones de relevancia para el cliente.
+
+### Decisiones que se pueden tomar a partir del análisis OLAP
+
+Basados en el análisis construido, es posible determinar tendencias en el uso de las las sillas para pasajeros y en el volumen de carga que se mueve en los distintos vuelos, desde diversos orígenes nacionales; esto le permitiría a un analista identificar patrones y tendencias para establecer nuevas rutas de transporte, proponer a un equipo comercial el fortalecimiento de las campañas publicitarias para motivar el uso del transporte aéreo. Así mismo permitiría identificar si es necesario mejorar la infraestructura aeroportuaria para determinados municipios o centros poblados en función del desaprovechamiento o sobrecarga de recursos disponibles.
+
+El aporte más relevante de los cubos OLAP integrados a Excel es la practicidad para los usuarios finales que no tienen experiencia en el uso de SQL y que podrían potencialmente obtener resultados erróneos y con mucho esfuerzo.
+
+### Publicación del análisis OLAP en Excel
+
+[OLAP Historia](https://github.com/franciscomartino/archivos/blob/main/OLAP_Historia.xlsx)
+
+Los archivos de soporte se encuentran cargados en el Github de este Wiki.
+
+## Publicación en Padlet
+
+El video ha sido cargado a la plataforma de Github y al Padlet.
+
+https://uniandes.padlet.org/miadvirtualmde/tk6fqm9rfqrygqu7
+
 
 # Entregable3. Evaluación de pares
 
