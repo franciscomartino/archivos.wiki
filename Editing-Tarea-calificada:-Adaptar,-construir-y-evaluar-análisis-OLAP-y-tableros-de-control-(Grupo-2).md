@@ -5,9 +5,22 @@
 
 # Entregable1. Nueva versión de los análisis realizados previamente (análisis OLAP y tableros de control), para que consuman los datos de la última versión de la base de datos creada
 
-**Parte1. Imágenes del tablero de control y análisis OLAP adaptados, indicando los cambios realizados**
+A continuación, se muestran las imágenes de los tableros construidos con la base de datos suministrados. En estas se pueden realizar varios análisis sobre los datos, entre ellos, los siguientes:
+Cantidad de vuelos a través del tiempo, en este se colocó los meses en las columnas para determinar algún efecto de la estacionalidad. También se le agregó un filtro por el tipo de uso que se le da al aeropuerto
 
-**Parte2. Publicación de los análisis para poder manipularlos y subir el código fuente asociado a los mismos**
+![imagen1](https://github.com/franciscomartino/archivos/blob/main/OLAP_imagen1.png)
+
+Adicionalmente, se calculó el porcentaje de ocupación de los vuelos dependiendo del tipo de uso que se le da al aeropuerto en el tiempo, para ello se dividió la cantidad de la cantidad de pasajeros sobre la cantidad de sillas disponibles
+
+![imagen2](https://github.com/franciscomartino/archivos/blob/main/OLAP_imagen2.png)
+
+Por otro lado, se calculó el porcentaje de ocupación de carga dependiendo del tipo de uso que se le da al aeropuerto en el tiempo, para ello se dividió la cantidad de la cantidad de carga a bordo sobre la cantidad de carga ofrecida
+
+![imagen3](https://github.com/franciscomartino/archivos/blob/main/OLAP_imagen3.png)
+
+Se adjunta el Excel donde se realizó el análisis OLAP
+
+[Análisis OLAP](https://github.com/franciscomartino/archivos/blob/main/An%C3%A1lisis%20OLAP.xlsx)
 
 ## Entregable 2. Análisis OLAP con nuevas dimensiones
 
