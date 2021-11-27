@@ -7,11 +7,32 @@
 
 ## Parte1
 
+| #| Fuente | Descripción | Proveedor | Potencial | Volumen | Frecuencia de generación | Confiabilidad
+| -| ------ | ----------- | --------- | --------- | ------- | ------------------------ | -------------
+| 1| Demografía y Población (DNP)| Datos Demográficos por departamento y provincia de Colombia | DNP (Departamento Nacional de Planeación) https://terridata.dnp.gov.co/index-app.html#/descargas | Datos de la evolución de la población por variables socio-demográficas como género y edad a nivel de Municipio y departamento de manera evolutiva desde el 2010 | 800 mil registros y 13 columnas | Anual | Datos oficiales DANE
+| 2| Economía (DNP)| Datos Macro económicos por departamento y provincia de Colombia | DNP (Departamento Nacional de Planeación) https://terridata.dnp.gov.co/index-app.html#/descargas | Datos evolutivos macroeconómicos como PBI, PBI per cápita, producción, entre otros a nivel de Municipio y departamento de manera evolutiva desde el 2000 hasta el 2019 | 400 mil registros y 13 columnas | Anual | Datos oficiales DANE
+| 3| Pobreza (DNP)| Datos relacionados a los índices de pobreza por departamento y provincia de Colombia  | DNP (Departamento Nacional de Planeación) https://terridata.dnp.gov.co/index-app.html#/descargas | Datos evolutivos relacionados a los índices de pobreza a nivel de Municipio y departamento de manera evolutiva desde el 2002 hasta el 2018 | 18 mil registros y 13 columnas | Anual | Datos oficiales DANE
+
 ## Parte2
 
 # Entregable2. Modelo dimensional y proceso ETL
 
 ## Parte1
+
+**Modelo Dimensional incluyendo nueva fuente de datos**
+
+![Diagrama Modelo Dimensional](https://github.com/franciscomartino/archivos/blob/main/Grupo2Final%20-%20Modelo%20Dimensional.jpeg)
+
+**Descripción**
+Hemos agregado 2 nuevas dimensiones y 1 tabla de hechos para modelar la información de los indicadores de pobreza:
+1. Dimensión GeografiaFecha: que incluye los datos de cada municipio por cada mes, se compone de la relación de las dos dimensiones ya existentes: Geogragia y Fecha.
+2. Indicador de Pobreza: contiene los datos de todos los indicadores relacionados a la Pobreza que nos proporciona DANE y DNP
+3. Tabla de Hechos HechoIndicadorPobreza que se alimenta a partir de las 2 dimensiones nuevas y que contiene el valor del dato del indicador de pobreza asociado para el año mes y el municipio en cuestión.
+
+
+**Script de Creación de Nuevas Tablas**
+
+[Creación de Nuevas Tablas](https://github.com/franciscomartino/archivos/blob/main/Grupo2Final%20-%20Creacion%20de%20Tablas%20Nuevas%20Fuentes.sql)
 
 ## Parte2
 
