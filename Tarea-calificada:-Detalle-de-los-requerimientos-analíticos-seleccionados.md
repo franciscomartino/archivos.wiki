@@ -19,6 +19,7 @@
 ## Parte 2
 
 **Publicación en Padlet (Propuestas de Proyecto Grupo C - Grupo 2)**
+
 [Link Padlet (Grupo 2)](https://uniandes.padlet.org/miadvirtualmde/ra9u17mr6swgm3qv)
 
 **Imagen de publicación en Padlet**
