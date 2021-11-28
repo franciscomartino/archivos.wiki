@@ -31,3 +31,7 @@
 ## Parte 1
 
 ## Parte 2
+
+**Avance de implementación de Análisis OLAP**
+
+[Avance OLAP](https://github.com/franciscomartino/archivos/blob/main/Grupo2Final%20-%20Avance%20Implementaci%C3%B3n%20An%C3%A1lisis%20OLAP.pdf)
