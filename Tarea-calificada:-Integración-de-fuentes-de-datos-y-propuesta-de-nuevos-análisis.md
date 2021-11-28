@@ -20,6 +20,7 @@
 ## Parte1
 
 **Modelo Dimensional incluyendo nueva fuente de datos**
+
 ![Diagrama Modelo Dimensional](https://github.com/franciscomartino/archivos/blob/main/Grupo2Final%20-%20Modelo%20Dimensional.jpeg)
 
 **Descripción**
@@ -30,6 +31,7 @@ Hemos agregado 2 nuevas dimensiones y 1 tabla de hechos para modelar la informac
 
 
 **Script de Creación de Nuevas Tablas**
+
 [Creación de Nuevas Tablas](https://github.com/franciscomartino/archivos/blob/main/Grupo2Final%20-%20Creacion%20de%20Tablas%20Nuevas%20Fuentes.sql)
 
 ## Parte2
@@ -41,15 +43,19 @@ Hemos agregado 2 nuevas dimensiones y 1 tabla de hechos para modelar la informac
 ## Parte1
 
 **Documentación de los análisis propuestos**
+
 [Análisis Propuestos](https://github.com/franciscomartino/archivos/blob/main/Grupo2Final%20-%20An%C3%A1lisis%20Propuestos%20a%20partir%20de%20las%20nuevas%20fuentes%20de%20datos.pdf)
 
 **Desarrollo de Análisis en Cubos OLAP**
+
 [Análisis OLAP](https://github.com/franciscomartino/archivos/blob/main/Grupo2Final%20-An%C3%A1lisis%20Nuevas%20Fuentes.xlsx)
 
 ## Parte2
 
 **Publicación en Padlet (Propuestas de Proyecto Grupo C - Grupo 2)**
+
 [Padlet](https://uniandes.padlet.org/miadvirtualmde/ra9u17mr6swgm3qv)
 
 **Imagen de Publicación**
+
 ![Padlet](https://github.com/franciscomartino/archivos/blob/main/Grupo2Final%20-%20Padlet%20Tarea%201.JPG)
