@@ -5,11 +5,24 @@
 
 # Entregable 1: Documentación de Análisis
 
+[Documentación de Análisis](https://github.com/franciscomartino/archivos/blob/main/Grupo2Final%20-%20An%C3%A1lisis%20Propuestos%20Finales.pdf)
+
 # Entregable 2: Mockups de los Análisis
 
 ## Parte 1
+**Imágenes de Mockups**
+
+![Tablero de Control](https://github.com/franciscomartino/archivos/blob/main/Grupo2Final%20-%20mockupTablero.png)
+
+![Análisis OLAP](https://github.com/franciscomartino/archivos/blob/main/Grupo2Final%20-%20mockupOLAP.JPG)
 
 ## Parte 2
+
+**Publicación en Padlet (Propuestas de Proyecto Grupo C - Grupo 2)**
+[Link Padlet (Grupo 2)](https://uniandes.padlet.org/miadvirtualmde/ra9u17mr6swgm3qv)
+
+**Imagen de publicación en Padlet**
+![Padlet Mockups](https://github.com/franciscomartino/archivos/blob/main/Grupo2Final%20-%20Padlet%20Mockups.JPG)
 
 # Entregable 3: Avance de la Implementación
 
