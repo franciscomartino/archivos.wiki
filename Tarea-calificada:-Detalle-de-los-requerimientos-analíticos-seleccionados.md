@@ -22,6 +22,7 @@
 [Link Padlet (Grupo 2)](https://uniandes.padlet.org/miadvirtualmde/ra9u17mr6swgm3qv)
 
 **Imagen de publicación en Padlet**
+
 ![Padlet Mockups](https://github.com/franciscomartino/archivos/blob/main/Grupo2Final%20-%20Padlet%20Mockups.JPG)
 
 # Entregable 3: Avance de la Implementación
