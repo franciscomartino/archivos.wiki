@@ -30,6 +30,14 @@
 
 ## Parte 1
 
+**Diagrama ETL**
+
+![Diagrama ETL](https://github.com/franciscomartino/archivos/blob/main/Grupo2Final%20-%20DiagramaETLFinal.jpg)
+
+**Código ETL**
+
+[Código ETL](https://github.com/franciscomartino/archivos/blob/main/Proceso_ETL_FuentesExternas.ipynb)
+
 ## Parte 2
 
 **Avance de implementación de Análisis OLAP**
