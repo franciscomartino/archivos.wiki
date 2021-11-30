@@ -86,6 +86,7 @@ Figura. Pairplot de variables numéricas del set de datos externos
 La mayoría de los datos son categóricos a excepción de la variable 'Dato Numérico' que es de interés para las dimensiones futuras del modelado de datos. En la gráfica es posible ver que la interacción entre los 'features' es independiente.
 
 **Script asociado al Perfilamiento mostrado**
+
 [Script Perfilamiento](https://github.com/franciscomartino/archivos/blob/main/Script_Perfilamiento.ipynb)
 
 # Entregable2. Modelo dimensional y proceso ETL
@@ -109,7 +110,48 @@ Hemos agregado 2 nuevas dimensiones y 1 tabla de hechos para modelar la informac
 
 ## Parte2
 
+**Código del Proceso ETL**
+
+[Script ETL](https://github.com/franciscomartino/archivos/blob/main/Proceso_ETL_FuentesExternas.ipynb)
+
 ## Parte3
+
+# Resultados Base de Datos Entregable 2 Parte 3
+
+La base de datos creada se encuentra ubicada en el archivo `Grupo2.bak` con la cuál es posible replicarla en una instancia de MS SQL Server.
+
+## Imágenes de datos cargados en las tablas
+
+![Tabla Aeropuerto](https://github.com/franciscomartino/archivos/blob/main/Tabla_Aeropuerto.png)
+
+![Tabla Caracteristicas](https://github.com/franciscomartino/archivos/blob/main/Tabla_Caracteristicas.png)
+
+![Tabla Categoria](https://github.com/franciscomartino/archivos/blob/main/Tabla_Categoria.png)
+
+![Tabla Geografia](https://github.com/franciscomartino/archivos/blob/main/Tabla_Geografia.png)
+
+![Tabla Hecho Indicador Pobreza](https://github.com/franciscomartino/archivos/blob/main/Tabla_HechoIndicador_Pobreza.png)
+
+![Tabla Hecho Vuelo](https://github.com/franciscomartino/archivos/blob/main/Tabla_HechoVuelo.png)
+
+![Tabla Indicador Pobreza](https://github.com/franciscomartino/archivos/blob/main/Tabla_Indicador_Pobreza.png)
+
+
+## Resumen de las tablas en el esquema de BD
+| Tabla                 | Filas | Columnas | Tipo            |
+| --------------------- | ----- | -------- | --------------- |
+| Aeropuerto            | 863   | 23       | Dimensión       |
+| Características       | 384   | 5        | Dimensión       |
+| Categoria             | 4     | 2        | Dimensión       |
+| CentroPoblado         | 7879  | 2        | Dimensión       |
+| Fecha                 | 84    | 3        | Dimensión       |
+| Geografía             | 145   | 5        | Dimensión       |
+| GeografíaFecha        | 140   | 3        | Dimensión       |
+| IndicadorPobreza      | 3     | 2        | Tabla de Hechos |
+| HechoCobertura        | 7879  | 6        | Tabla de Hechos |
+| HechoIndicadorPobreza | 420   | 4        | Tabla de Hechos |
+| HechoVuelo            | 82559 | 10       | Tabla de Hechos |
+
 
 # Entregable3. Documentación de nuevos análisis
 
