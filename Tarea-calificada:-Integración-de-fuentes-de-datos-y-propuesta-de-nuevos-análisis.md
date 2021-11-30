@@ -15,6 +15,79 @@
 
 ## Parte2
 
+# Perfilamiento Fuente Externa Entregable 1 Parte 2
+
+Este ejercicio se realizó mediante el apoyo del software Python. Con uso de las librerías `pandas` y `seaborn` para la graficación de los elementos. El paquete `missingno` se utilizará como apoyo para la verificación de los contenidos de los datos de los archivos.
+
+## Inspección de datos
+
+Como fuente externa se usaron datos del DANE con respecto a los indicadores de pobreza por departamento y municipio, los cuales se encuentran resumidos en el archivo `TerriData_Dim14.xlsx`.
+
+[Data Externa Pobreza](https://github.com/franciscomartino/archivos/blob/main/TerriData_Dim14.xlsx)
+
+### Datos Externos
+
+El archivo de datos contiene 13 columnas y 18276 filas con datos. La salida del descriptor de pandas .info(), junto con la descripción de los datos brindada. Es importante mencionar aquí que las columnas cuyo tipo de dato es `object` hacen referencia a datos de tipo `String`, a excepción de las columnas 16 y 17, las cuales corresponden a datos que deberían contener fechas, pero que por sus formatos no han sido apropiadamente transformados en fecha. Esto deberá resolverse para poder analizarlos en futuro. Adicionalmente, de acuerdo con el diccionario que se provee en el ejercicio hace falta una variable de nombre `orientación` la cual no se encuentra registrada en el archivo que está disponible. Así mismo, se observa que hay una variable `Unnamed: 0`, la cuál aparentemente no hace referencia ningún elemento de análisis, y se sospecha constituye un `id` o llave primaria de la tabla de SQL de la que fué exportada; para el resto del análisis esta variable será descartada.
+
+| #    | Column              | Non-Null Count  | Dtype   | Descripción                                                       |
+| ---- | ------------------- | --------------- | ------- | ----------------------------------------------------------------- |
+| 0    | Código Departamento | 18276 non-null  | float64 | Indicador de dos dígitos que hace referencia al departamento.     |
+| 1    | Departamento        | 18276 non-null  | object  | Nombre del departamento.                                          |
+| 2    | Código Entidad      | 18276 non-null  | float64 | Código identificador de la entidad departamental.                 |
+| 3    | Entidad             | 18276 non-null  | object  | Nombre de la entidad departamental o municipio de referencia.     |
+| 4    | Dimensión           | 18276 non-null  | object  | Dimensión de análisis de pobreza.                                 |
+| 5    | Subcategoría        | 18276 non-null  | object  | División de análisis de pobreza.                                  |
+| 6    | Indicador           | 18276 non-null  | object  | Tipo de indicador utilizado para medir la pobreza.                |
+| 7    | Dato Numérico       | 16526 non-null  | object  | Valor en unidades porcentuales del indicador de pobreza.          |
+| 8    | Dato Cualitativo    | 0 non-null      | float64 | Clasificación cualitativa del nivel de pobreza.                   |
+| 9    | Año                 | 18276 non-null  | float64 | Año de la medición                                                |
+| 10   | Mes                 | 18276 non-null  | float64 | Mes de la medición                                                |
+| 11   | Fuente              | 18276 non-null  | object  | Origen de información incluido en la base de datos original.      |
+| 12   | Unidad de Medida    | 18276 non-null  | object  | Alerta para informar que los valores deben ser divididos por 100. |                             |
+
+Figura. Proporción de datos faltantes en la muestra de datos externos
+
+![missingdatosexternos](https://github.com/franciscomartino/archivos/blob/main/missingdatosexternos.png)
+
+De la primera inspección que reporta el software, es posible identificar también que dos de las columnas no tienen la totalidad de los datos dentro de sus registros, es decir contienen datos nulos. Las columnas 'Dato Numérico' y 'Dato Cualitativo' son aquellas afectadas. Puesto que no se disponen datos de 'Dato Cualitativo' no se habrá de tener en cuenta esta variable, y para aquellos registros que no tienen información en en 'Dato Cuantitativo' se procede a usar la funcion `fillna` para incorporar ceros en lugar de nulos. Con esta política, es posible obtener una completitud del 100% en la fuente de datos a trabajar.A sí mismo al inspeccionar con el comando `externa.duplicated().any()` se encuentra que la base de datos se encuentra libre de valores duplicados que puedan interferir en el análisis.
+
+* Estadísticas descriptivas y gráficas
+
+A continuación se muestran algunas estadísticas descriptivas de los datos de los que se dispone en el dataset de la fuente externa.
+
+*Variables Categóricas*
+| Medida | Departamento | Entidad | Dimensión | Subcategoría           | Indicador                                | Fuente | Unidad de Medida                                |
+| ------ | ------------ | ------- | --------- | ---------------------- | ---------------------------------------- | ------ | ----------------------------------------------- |
+| count  | 18276        | 18276   | 18276     | 18276                  | 18276                                    | 18276  | 18276                                           |
+| unique | 34           | 1044    | 1         | 5                      | 19                                       | 3      | 3                                               |
+| top    | Antioquia    | Arauca  | Pobreza   | Indicadores de pobreza | Índice de pobreza multidimensional - IPM | DANE   | Porcentaje (el valor está multiplicado por 100) |
+| freq   | 1569         | 199     | 18276     | 15204                  | 2235                                     | 9534   | 11663                                           |
+
+Las variables de tipo `String` reportan la cantidad de datos mostrada anteriormente en el análisis de completitud, así mismo muestran cuál es la Moda de los registros y la frecuencia de aparición.
+
+*Variables Numéricas*
+
+| Medida | Código Departamento | Código Entidad | Dato Numérico | Dato Cualitativo | Año      | Mes      |
+| ------ | ------------------- | -------------- | ------------- | ---------------- | -------- | -------- |
+| count  | 18276.00            | 18276.00       | 16526.00      | 0.0              | 18276.00 | 18276.00 |
+| mean   | 42.06               | 42349.03       | 30.69         | NaN              | 2013.64  | 11.99    |
+| std    | 28.40               | 28343.03       | 27.27         | NaN              | 5.41     | 0.09     |
+| min    | 1.00                | 1001.00        | 0.00          | NaN              | 2002.00  | 11.00    |
+| 25%    | 17.00               | 17000.75       | 6.38          | NaN              | 2010.00  | 12.00    |
+| 50%    | 41.00               | 41026.00       | 23.50         | NaN              | 2017.00  | 12.00    |
+| 75%    | 68.00               | 68324.00       | 49.57         | NaN              | 2018.00  | 12.00    |
+| max    | 99.00               | 99773.00       | 100.00        | NaN              | 2018.00  | 12.00    |
+
+Algunos histogramas y diagramas de correlación que permiten comparar los datos de las variables se muestran a continuación.
+Figura. Pairplot de variables numéricas del set de datos externos
+
+![pairplot](https://github.com/franciscomartino/archivos/blob/main/pairplot.png)
+
+La mayoría de los datos son categóricos a excepción de la variable 'Dato Numérico' que es de interés para las dimensiones futuras del modelado de datos. En la gráfica es posible ver que la interacción entre los 'features' es independiente.
+
+**Script asociado al Perfilamiento mostrado**
+[Script Perfilamiento](https://github.com/franciscomartino/archivos/blob/main/Script_Perfilamiento.ipynb)
+
 # Entregable2. Modelo dimensional y proceso ETL
 
 ## Parte1
