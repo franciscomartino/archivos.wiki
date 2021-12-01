@@ -141,3 +141,16 @@ Planteamos la siguiente metodología para las entregas del proyecto:
 [Padlet Final](https://github.com/franciscomartino/archivos/blob/main/Padlet%20Final.JPG)
 
 # Entregable 5: Evaluación del video de otro grupo
+
+**Documento de Evaluación por Pares**
+
+[Evaluación por Pares al Grupo 21](https://github.com/franciscomartino/archivos/blob/main/Evaluaci%C3%B3n%20por%20Pares%20-%20Trabajo%20Final.pdf)
+
+**Evidencia en el Padlet**
+
+[Link al Padlet](https://uniandes.padlet.org/miadvirtualmde/ra9u17mr6swgm3qv)
+
+**Imagen del Padlet**
+
+![Padlet](https://github.com/franciscomartino/archivos/blob/main/Evaluaci%C3%B3n%20por%20Pares%20-%20Padlet.JPG)
+
