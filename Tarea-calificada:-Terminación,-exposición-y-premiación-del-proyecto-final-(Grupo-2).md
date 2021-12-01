@@ -128,4 +128,16 @@ Planteamos la siguiente metodología para las entregas del proyecto:
 
 # Entregable 4: Video a Junta Directiva
 
+**Enlace del video**
+
+[Video](https://youtu.be/--YfAuUfbZI)
+
+**Publicación en Padlet**
+
+[Padlet](https://uniandes.padlet.org/miadvirtualmde/ra9u17mr6swgm3qv)
+
+**Imagen Padlet**
+
+[Padlet Final](https://github.com/franciscomartino/archivos/blob/main/Padlet%20Final.JPG)
+
 # Entregable 5: Evaluación del video de otro grupo
