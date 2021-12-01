@@ -114,6 +114,18 @@ Este análisis nos ayuda a entender si existe cierta relación entre la evoluci�
 
 # Entregable 3: Arquitectura y Metodología Propuestas
 
+**Arquitectura**
+
+Para la realización del trabajo proponemos el siguiente diagrama de arquitectura de componentes:
+
+![Arquitectura](https://github.com/franciscomartino/archivos/blob/main/TrabajoFinal%20-%20Arquitectura.jpg)
+
+**Metodología**
+
+Planteamos la siguiente metodología para las entregas del proyecto:
+
+[Metodología](https://github.com/franciscomartino/archivos/blob/main/Metodolog%C3%ADa%20Propuesta.pdf)
+
 # Entregable 4: Video a Junta Directiva
 
 # Entregable 5: Evaluación del video de otro grupo
