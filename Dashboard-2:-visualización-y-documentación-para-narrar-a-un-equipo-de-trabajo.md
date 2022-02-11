@@ -22,3 +22,39 @@
 | Highest level of education completed | Texto | Nivel máximo de educación alcanzado por la persona que llenó el formulario
 | Gender | Texto | Género de la persona que llenó el formulario
 | Race | Texto | Raza/Etnia de la persona que llenó el formulario
+
+
+## 2. Variables Adicionales luego del Modelado
+
+| Variable | Tipo | Descripción 
+| ---------| -----| -----------
+| City_cleaned | Geográfica - Ciudad | Ciudad en donde trabaja la persona que llenó el formulario luego de ser limpiada y filtrada
+| compensaciones | Número | Ingresos adicionales al ingreso anual que genera la persona que llenó el formulario (pr ejemplo: bonos) convertidos a Pesos Colombianos
+| Country_cleaned | Geográfica - País | País en donde trabaja la persona que llenó el formulario luego de ser limpiado y filtrado
+| salario_anual | Número | Ingresos anualizados que tiene la persona que llenó el formulario convertidos a Pesos Colombianos
+| salario_total | Número | Suma de los ingresos anuales y compensaciones en Pesos Colombianos
+
+## 3. Paso a paso para actualizar y modelar los datos
+
+-	Limpieza del campo País (Country):
+
+o	Primero en Excel se analiza la totalidad de valores que tiene el campo Country y se ordena de mayor a menor según la cantidad de respuestas
+
+o	Como se observa, el país con más valores es Estados Unidos, por lo tanto, se copia todos los valores que hacen referencia a USA.
+
+o	El paso anterior se repite para los países con más valores asociados: Reino Unido, Canadá, Países Bajos, Nueva Zelanda.
+
+o	Al resto de países se les asigna el valor en minúsculas y sin espacio
+
+o	Finalmente se crea el campo nuevo “Country_cleaned” según el siguiente código:
+
+`CASE
+WHEN TRIM(LOWER(Country)) IN ("united states","usa","us","united states ","u.s.","usa ","united states of america"," us","america","u.s.a.","united states of america ","us ","u.s","united state","u.s. ","unites states","california ","united stated","u.s.a","the united states","united sates","u. s. ","united state of america","unites states ","unitedstates","u. s.","united statea","isa","united stares","the us","unite states","i.s.","united sates of america","usa tomorrow ","united states- puerto rico","usa, but for foreign gov't","united stares ","ua","united sttes"," united states","is","united stattes","unitef stated","unted states","for the united states government, but posted overseas","u.s>","united statees","united states is america","united states of american ","united statew","united status","uniyed states","u.sa","uniited states","united  states"," u.s.","united stateds","united states (i work from home and my clients are all over the us/canada/pr","united states of american","united states of americas","united statss","united statues","united statws","u.s.a. ","uniteed states","uniter statez","u. s ","unitied states","uniyes states","untied states","u.a.","us govt employee overseas, country withheld","usa (company is based in a us territory, i work remote)","usa-- virgin islands","usaa","united statesp","united y","uss","us of a","u.s.a ","usab","usat","usd", "us", "usa tomorrow") THEN "USA"
+WHEN TRIM(LOWER(Country)) IN  ("uk","united kingdom","ireland","ireland ","united kingdom ","uk ","britain ","u.k. ","england, uk","wales","great britain ","u.k.","united kingdom (england)","england","england ","england, gb","england, uk.","england, united kingdom","england, united kingdom ","great britain","england/uk","englang","northern ireland","northern ireland ","northern ireland, united kingdom","scotland","scotland ","scotland, uk","u.k","u.k. (northern england)","uk (england)","uk (northern ireland)","uk for u.s. company","uk, but for globally fully remote company","united kindom","united kingdom.","united kingdomk","unites kingdom ","wales (uk)","wales (united kingdom)","wales, uk") THEN "UK"
+WHEN TRIM(LOWER(Country)) IN ("can","canad","canada","canada ","canada and usa","canada, ottawa, ontario","canadã¡","canadw","canda","csnada", "canadá") THEN "Canada"
+WHEN TRIM(LOWER(Country)) IN ("nederland","netherlands","netherlands ","the netherlands","the netherlands ") THEN "Netherlands"
+WHEN TRIM(LOWER(Country)) IN (" new zealand","new zealand","new zealand ","new zealand aotearoa","nz") THEN "New Zealand"
+ELSE TRIM(LOWER(Country))
+END`
+
+
