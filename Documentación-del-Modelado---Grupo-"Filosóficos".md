@@ -446,10 +446,10 @@ Nos van a servir tanto para poder filtrar los gráficos, como para poder mostrar
 
 Nos servirán para filtrar los gráficos, como para también mostrar la distribución de los estudiantes que contestan la encuesta por cada una de las variables. Las más importantes son:
 
--Estrato de la Vivienda
--Género
--Edad
--Características del colegio de procedencia: ubicación (urbano o rural), si es bilingüe o no
+- Estrato de la Vivienda
+- Género
+- Edad
+- Características del colegio de procedencia: ubicación (urbano o rural), si es bilingüe o no
 
 #### Variables de Puntaje (Resultados)
 
