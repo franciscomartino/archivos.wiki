@@ -444,7 +444,7 @@ Nos van a servir tanto para poder filtrar los gráficos, como para poder mostrar
 
 #### Variables Demográficas
 
-Nos servirán para filtrar los gráficos, como para también mostrar la distribución de los estudiantes que contestan la encuesta por cada una de las variables. Las más importantes son:
+Nos servirán tanto para filtrar los gráficos, como para mostrar la distribución de los estudiantes que contestan la encuesta por cada una de las variables. Las más importantes son:
 
 - Estrato de la Vivienda
 - Género
